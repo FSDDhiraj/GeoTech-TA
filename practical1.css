@@ -1,0 +1,89 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #eaf2ff;
+    margin: 0;
+}
+
+.page {
+    width: 100%;
+    max-width: 480px;
+    margin: auto;
+    padding-top: 45px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.15);
+    margin-bottom: 22px;
+}
+
+h2, h3 {
+    text-align: center;
+    margin: 0;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    margin-bottom: 3px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+input {
+    width: 95%;
+    padding: 9px;
+    border-radius: 8px;
+    border: 1px solid #ccd4e0;
+    background: #f7f9ff;
+    outline: none;
+    font-size: 14px;
+}
+
+button {
+    width: 100%;
+    background: #0078ff;
+    color: white;
+    padding: 11px;
+    border-radius: 8px;
+    border: none;
+    margin-top: 14px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #005fcc;
+}
+
+.result-card {
+    display: none;
+}
+
+#output {
+    background: #f2f6ff;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+canvas {
+    width: 100% !important;
+    height: 220px !important;
+}

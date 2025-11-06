@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 1</title>
+    <link rel="stylesheet" href="practical1.css">
+</head>
+<body>
+     <div class="page">
+
+    <!-- INPUT CARD -->
+    <div class="card input-card">
+        <h2>💧 Soil Water Content Calculator</h2>
+        <p class="subtitle">Oven Drying Method (Geotech Engineering)</p>
+
+        <div class="input-group">
+            <label>M1 (Empty container)</label>
+            <input id="m1" type="number" placeholder="grams">
+        </div>
+
+        <div class="input-group">
+            <label>M2 (Container + moist soil)</label>
+            <input id="m2" type="number" placeholder="grams">
+        </div>
+
+        <div class="input-group">
+            <label>M3 (Container + dry soil)</label>
+            <input id="m3" type="number" placeholder="grams">
+        </div>
+
+        <button onclick="calculate()">Calculate Water Content</button>
+    </div>
+
+    <!-- RESULT CARD -->
+    <div class="card result-card" id="resultBox" style="display:none;">
+        <h3>📌 Results</h3>
+        <pre id="output"></pre>
+        <canvas id="chart"></canvas>
+    </div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="practical1.js"></script>
+</body>
+</html>
